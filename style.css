@@ -39,7 +39,7 @@
 }
 
 .nav-option ul li {
-  font-size: 17px;
+  font-size: 20px;
   font-family: 'Open Sans', sans-serif;
 }
 
@@ -47,7 +47,6 @@
   color: #575757;
 }
 /* navbar end */
-
 
 /* hero banner start */
 .hero {
@@ -61,13 +60,14 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  height: 90vh;
+  height: 100%;
   width: 100%;
   display: grid;
   justify-items: center;
   align-items: center;
   /* margine bottom */
-  margin-bottom: 8rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 10rem;
 }
 
 .hero-tittle {
@@ -75,29 +75,100 @@
   font-family: 'Open Sans', sans-serif;
   display: grid;
   gap: 25px;
+  padding-top: 10rem;
+  
 }
 .hero-tittle h1 {
-  font-size: 3rem;
-  margin-left: 5%;
+  font-size: 4rem;
+  margin-left: 4%;
 }
 
-.hero-tittle p{
-    text-align: center;
-    word-spacing: 3px;
+.hero-tittle p {
+  text-align: center;
+  word-spacing: 3px;
+  margin-bottom: 22rem;
 }
 
 .hero-tittle button {
   width: 40%;
   margin-left: 28%;
-  padding: 15px 8%;
+  padding: 19px 8%;
   background-color: #2563eb;
   border: none;
   color: white;
   font-size: 16px;
   font-weight: 700;
   border-radius: 10px;
-  margin-top: 22rem;
+}
+/* hero banner end */
 
+
+
+main {
+  margin: auto;
+  padding: 25px 9%;
+  margin-top: 5rem;
+}
+/* Speaker start */
+.meet{
+  margin-bottom: 12rem;
 }
 
-/* hero banner end */
+.meet h2 {
+  font-size: 4rem;
+  font-family: 'Open Sans', sans-serif;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.Speakers{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.speakers-box {
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+ 
+}
+
+.speaker-info {
+  padding: 2rem 2.1rem;
+}
+
+.speakers-box .grp {
+  color: #2563eb;
+  font-size: 1.2rem;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+  padding-bottom: 0.5rem;
+}
+
+.speakers-box h3 {
+  font-size: 1.8rem;
+  font-family: 'Open Sans', sans-serif;
+  padding-bottom: 0.5rem;
+}
+
+.spjob {
+  font-size: 1.2rem;
+  font-family: 'Open Sans', sans-serif;
+  color: #2d2b2b;
+  padding-bottom: 0.6rem;
+}
+
+.speakers-box img{
+  width: 100%;
+  object-fit: cover;
+   border-radius: 16px 16px 0 0;
+  
+}
+
+.speakers-box{
+  border-radius: 1rem;
+}
+/* Speaker end */
+
+/* Pakege start */
