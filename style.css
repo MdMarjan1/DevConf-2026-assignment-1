@@ -76,7 +76,6 @@
   display: grid;
   gap: 25px;
   padding-top: 10rem;
-  
 }
 .hero-tittle h1 {
   font-size: 4rem;
@@ -102,15 +101,13 @@
 }
 /* hero banner end */
 
-
-
 main {
   margin: auto;
   padding: 25px 9%;
   margin-top: 5rem;
 }
 /* Speaker start */
-.meet{
+.meet {
   margin-bottom: 12rem;
 }
 
@@ -121,7 +118,7 @@ main {
   margin-bottom: 2.5rem;
 }
 
-.Speakers{
+.Speakers {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 2rem;
@@ -131,7 +128,6 @@ main {
   background-color: white;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   border-radius: 10px;
- 
 }
 
 .speaker-info {
@@ -159,16 +155,30 @@ main {
   padding-bottom: 0.6rem;
 }
 
-.speakers-box img{
+.speakers-box img {
   width: 100%;
   object-fit: cover;
-   border-radius: 16px 16px 0 0;
-  
+  border-radius: 16px 16px 0 0;
 }
 
-.speakers-box{
+.speakers-box {
   border-radius: 1rem;
 }
 /* Speaker end */
 
 /* Pakege start */
+.pakege-tittle {
+  text-align: center;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.pakege-tittle h2{
+  font-size: 4rem;
+  padding-bottom: 1.2rem;
+}
+
+.pakege-tittle p{
+  font-size: 1.4rem;
+  margin-bottom: 3rem;
+}
+
