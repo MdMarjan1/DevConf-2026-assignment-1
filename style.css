@@ -408,16 +408,17 @@ main {
   padding-bottom: 2rem;
 }
 
+.minis-logo img{
+  width: 6rem;
+  height: auto;
+}
+
 .socials i{
   color: white;
   margin-right: 1.5rem;
   font-size: 1.6rem;
 }
 
-.minis-logo img{
-  width: 40px;
-  height: auto;
-}
 
 .foot-section hr{
   background-color: #f0f0f062;
@@ -429,7 +430,6 @@ main {
 .footer-second{
   display: flex;
   justify-content: space-between;
-
 }
 
 .footer-second p{
