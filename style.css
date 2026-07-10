@@ -182,3 +182,103 @@ main {
   margin-bottom: 3rem;
 }
 
+.pakege-pricing{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.pakege-carts{
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 1rem;
+  padding: 1.5rem 2rem ;
+  font-family: "Open Sans", sans-serif;
+
+}
+
+.pakege-carts h4{
+  color: #575757;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.pakege-carts h2{
+  font-size: 4rem;
+}
+
+.pakege-carts p{
+  color: #6e6e6e;
+  font-size: 1rem;
+  font-weight: 500;
+  padding-bottom: 1.4rem;
+}
+
+.pakege-carts hr{
+  background-color: #c3c2c262;
+  border: none;
+  height: 2px;
+  margin-bottom: 1.4rem;
+}
+
+.pakege-carts ul {
+  list-style: none;
+  padding-left: 0;
+  padding-bottom: 1.1rem;
+}
+
+.pakege-carts ul>li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.pakege-carts ul>li::before {
+  content: "•";
+  color: #007bff;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.pakege-carts button{
+  border: 1px solid #007bff;;
+  color: #007bff;
+  border-radius: 6px;
+  background: transparent;
+  font-size: 1.2rem;
+  font-weight: 700;
+  padding: 1rem 5rem;
+  width: 100%;
+  
+}
+
+/* blue-curts box 2 */
+.blue-curts{
+  background-color: #0D1B2A;
+}
+
+.blue-curts h4{
+  color: #3B82F6;
+
+}
+
+.blue-curts h2{
+  color: white;
+}
+
+.blue-curts ul>li{
+  color: #ddd3d3;
+}
+
+.blue-curts button{
+  background-color: #007bff;
+  color: white;
+ 
+}
+/* Pakege end */
