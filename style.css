@@ -368,4 +368,11 @@ main {
   font-size: 0.95rem;
   line-height: 1.7;
 }
+
+.faq-section{
+  display: grid;
+  text-align: center;
+  width: 100%;
+
+}
 /* FAQ End */
