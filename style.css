@@ -382,7 +382,7 @@ main {
 .footer-fast{
   display: flex;
   justify-content: space-between;
-  padding-bottom: 3rem;
+  padding-bottom: 2rem;
 }
 
 .socials i{
@@ -394,4 +394,28 @@ main {
 .minis-logo img{
   width: 40px;
   height: auto;
+}
+
+.foot-section hr{
+  background-color: #f0f0f062;
+  border: none;
+  height: 2px;
+  margin-bottom: 1rem;
+}
+
+.footer-second{
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.footer-second p{
+  color: #fdeded98;
+   font-family: 'Open Sans', sans-serif;
+   font-size: 1.1rem;
+
+}
+
+.policy{
+  word-spacing: 6px;
 }
