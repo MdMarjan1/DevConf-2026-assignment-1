@@ -1,0 +1,2 @@
+i making tech related website. you know already today my task is add new extra component show in website  so give me any idea how i will add   FAQ Accordion in my website
+i want to use only html and css
