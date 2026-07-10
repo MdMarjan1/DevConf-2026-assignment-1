@@ -369,10 +369,29 @@ main {
   line-height: 1.7;
 }
 
-.faq-section{
-  display: grid;
-  text-align: center;
-  width: 100%;
 
-}
 /* FAQ End */
+
+/* footer start */
+.dev-foot{
+  background-color: #0D1B2A;
+  height: 25vh;
+  padding: 3rem 9%;
+}
+
+.footer-fast{
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 3rem;
+}
+
+.socials i{
+  color: white;
+  margin-right: 1.5rem;
+  font-size: 1.6rem;
+}
+
+.minis-logo img{
+  width: 40px;
+  height: auto;
+}
